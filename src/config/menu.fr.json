@@ -45,6 +45,73 @@
     },
     {
       "enable": true,
+      "name": "Pages",
+      "hasChildren": true,
+      "children": [
+        {
+          "enable": true,
+          "name": "Accueil",
+          "url": "/",
+          "weight": 0
+        },
+        {
+          "enable": true,
+          "name": "Services",
+          "url": "/services/",
+          "weight": 1
+        },
+        {
+          "enable": true,
+          "name": "Détail d’un service",
+          "url": "/services/service-02/",
+          "weight": 2
+        },
+        {
+          "enable": true,
+          "name": "Blog",
+          "url": "/blog/",
+          "weight": 3
+        },
+        {
+          "enable": true,
+          "name": "Article",
+          "url": "/blog/custom-blog-slug/",
+          "weight": 4
+        },
+        {
+          "enable": true,
+          "name": "Équipe",
+          "url": "/team/",
+          "weight": 5
+        },
+        {
+          "enable": true,
+          "name": "Membre de l’équipe",
+          "url": "/team/adrian-keller/",
+          "weight": 6
+        },
+        {
+          "enable": true,
+          "name": "Politique de confidentialité",
+          "url": "/privacy-policy/",
+          "weight": 7
+        },
+        {
+          "enable": true,
+          "name": "Conditions générales",
+          "url": "/terms-conditions/",
+          "weight": 8
+        },
+        {
+          "enable": true,
+          "name": "Page 404",
+          "url": "/404/",
+          "weight": 9
+        }
+      ]
+    },
+    {
+      "enable": true,
       "name": "Blog",
       "url": "/blog/"
     },
