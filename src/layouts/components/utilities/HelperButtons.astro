@@ -1,16 +1,11 @@
 ---
-import path from "path";
 import Button from "../Button.astro";
 
-// Get project root (Astro always starts server in project root)
-const projectRoot = process.cwd();
-
-// Get project folder name
-const themeName = path.basename(projectRoot);
-
-// Remove `-lite` word from themeName since buy link should be for pro version
-const proThemeName = themeName.replace("-lite", "");
-const buyLink = `https://getastrothemes.com/astro-themes/${proThemeName}/?initiate-checkout=true`;
+// Fixed links: the project folder name is different on every machine and host
+// (Cloudflare builds in "repo"), so it can't be used to work out the theme.
+const buyLink =
+  "https://getastrothemes.com/astro-themes/techlo/?initiate-checkout=true";
+const downloadLink = "https://getastrothemes.com/astro-themes/techlo-lite/";
 ---
 
 <div
@@ -26,7 +21,7 @@ const buyLink = `https://getastrothemes.com/astro-themes/${proThemeName}/?initia
   />
   <Button
     variant="outline"
-    url={`https://getastrothemes.com/astro-themes/${themeName}/`}
+    url={downloadLink}
     target="_blank"
     hoverEffect="text-flip"
     label="Download Now"

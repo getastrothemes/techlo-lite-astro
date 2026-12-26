@@ -26,7 +26,7 @@ buttons:
     hoverEffect: "magnetic-text-flip" # Enum: text-flip | creative-fill | magnetic | magnetic-text-flip
     icon: # Object
       enable: false
-      name: "ArrowUpRight" # String: Lucide Icon Name - https://lucide.de v/icons/?search=
+      name: "ArrowUpRight" # String: Lucide Icon Name - https://lucide.dev/icons/?search=
       position: "right" # Enum: left | right (Note: text variant is always right)
     rel: "noopener"
     target: "_blank" # String: _blank | _self
