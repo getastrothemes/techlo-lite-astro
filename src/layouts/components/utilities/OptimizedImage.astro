@@ -11,8 +11,8 @@ interface Props extends astroHTML.JSX.ImgHTMLAttributes {
   src: string;
   inlineSvg?: boolean;
   alt?: string;
-  width?: number | string;
-  height?: number | string;
+  width?: number | `${number}`;
+  height?: number | `${number}`;
   widths?: number[];
   sizes?: string;
   quality?: number | string;
@@ -99,7 +99,6 @@ if (!isRemoteImage) {
   inlineSvg && SVG && src.includes(".svg") ? (
     <Fragment set:html={SVG} />
   ) : image ? (
-    // @ts-expect-error
     <Image
       style={style}
       alt={alt || ""}
@@ -107,7 +106,6 @@ if (!isRemoteImage) {
       height={height}
       widths={widths}
       sizes={sizes}
-      formats={formats}
       loading={resolvedLoading}
       decoding={resolvedDecoding}
       src={image}
